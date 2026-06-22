@@ -1,0 +1,76 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 95.7%;
+    --foreground: 222.2 47.4% 11.2%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+
+    --primary: 359 97% 25%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 47 69% 59%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --accent: 47 69% 59%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 222.2 84% 4.9%;
+
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-broadway-background text-broadway-text font-inter;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-playfair;
+  }
+}
+
+@layer components {
+  .hover-card {
+    @apply bg-white shadow-lg rounded-lg p-4 absolute transform transition-all duration-200 opacity-0 group-hover:opacity-100 z-10;
+  }
+  
+  .stat-card {
+    @apply bg-white shadow-md rounded-lg p-5 border-l-4 transition-all duration-300 hover:shadow-lg hover:scale-[1.02];
+  }
+
+  .chart-container {
+    @apply relative mt-10 mb-20;
+  }
+
+  .section-heading {
+    @apply text-3xl sm:text-4xl md:text-5xl font-bold text-broadway-primary mb-4;
+  }
+
+  .section-subheading {
+    @apply text-xl sm:text-2xl font-medium text-broadway-text mb-10;
+  }
+}
