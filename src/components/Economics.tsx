@@ -1,46 +1,42 @@
-
-
 import React from 'react';
 import { Card, CardContent } from '@/components/ui/card';
-import { Separator } from '@/components/ui/separator';
 import EconomicsCarousel from './EconomicsCarousel';
 
 const Economics: React.FC = () => {
   return (
-    <section id="economics" className="py-16 px-4 md:px-8 bg-white">
-      <div className="container mx-auto">
-        <h2 className="section-heading text-center">Economics of Broadway</h2>
-        
+    <section id="economics" className="py-20 md:py-28 px-6 bg-background">
+      <div className="container mx-auto max-w-5xl">
+        <p className="editorial-kicker text-center mb-4">Chapter II</p>
+        <h2 className="section-heading">Economics of Broadway</h2>
+
         {/* Part 1: Raising Money */}
-        <div className="mb-12">
-          <h3 className="text-2xl md:text-3xl font-bold text-broadway-primary mb-6 text-center">
+        <div className="mt-16 mb-16">
+          <h3 className="font-serif text-2xl md:text-3xl text-primary mb-6 text-center italic">
             Raising Money for a Broadway Production
           </h3>
-          <Card className="border-none shadow-md">
-            <CardContent className="p-6 md:p-8">
-              <p className="mb-4">
-                Broadway shows have two budgets:
-              </p>
-              
-              <div className="mb-6">
-                <h4 className="text-lg font-semibold text-broadway-primary mb-2">The Production Budget</h4>
-                <ul className="list-disc list-inside text-gray-700 space-y-1">
+          <Card className="border border-accent/40 rounded-sm bg-card shadow-none">
+            <CardContent className="p-6 md:p-8 space-y-6">
+              <p className="text-lg">Broadway shows have two budgets:</p>
+
+              <div>
+                <h4 className="font-serif text-xl text-primary mb-2">The Production Budget</h4>
+                <ul className="list-disc list-inside text-foreground/85 space-y-1">
                   <li>What it costs to get to opening night</li>
                   <li>Money is raised by producers from investors</li>
                 </ul>
               </div>
-              
-              <div className="mb-6">
-                <h4 className="text-lg font-semibold text-broadway-primary mb-2">The Operating Budget</h4>
-                <ul className="list-disc list-inside text-gray-700 space-y-1">
+
+              <div>
+                <h4 className="font-serif text-xl text-primary mb-2">The Operating Budget</h4>
+                <ul className="list-disc list-inside text-foreground/85 space-y-1">
                   <li>Cost to run a show each week</li>
                   <li>ex: salaries, cost to rent the theater, cost to maintain sets, costumes, props, lighting and sound, etc.</li>
                 </ul>
               </div>
-              
-              <div className="space-y-3 text-gray-700">
+
+              <div className="space-y-3 text-foreground/85 border-t border-accent/30 pt-5">
                 <p>
-                  Prior to recoupment (when 100% of the production budget is returned to the investors), 
+                  Prior to recoupment (when 100% of the production budget is returned to the investors),
                   100% of profits (whatever is left over after operating budget is paid) goes to the investors.
                 </p>
                 <p>
@@ -50,43 +46,40 @@ const Economics: React.FC = () => {
             </CardContent>
           </Card>
 
-          {/* Images and Citation */}
-          <div className="mt-8 space-y-6">
+          <div className="mt-8 space-y-4">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div className="text-center">
-                <img 
-                  src="/lovable-uploads/f6a7b6bc-df3c-43d0-a471-aab457a0860c.png" 
+                <img
+                  src="/lovable-uploads/f6a7b6bc-df3c-43d0-a471-aab457a0860c.png"
                   alt="Broadway producers' cut: Hamilton case study showing projected royalty pool post-recoupment"
-                  className="w-full h-auto rounded-lg shadow-md"
+                  className="w-full h-auto rounded-sm border border-accent/30"
                 />
               </div>
               <div className="text-center">
-                <img 
-                  src="/lovable-uploads/eb1473a8-9445-4e5c-9b3f-c674715ad8f3.png" 
+                <img
+                  src="/lovable-uploads/eb1473a8-9445-4e5c-9b3f-c674715ad8f3.png"
                   alt="Average weekly overhead costs for a Broadway musical showing operating expenses"
-                  className="w-full h-auto rounded-lg shadow-md"
+                  className="w-full h-auto rounded-sm border border-accent/30"
                 />
               </div>
             </div>
-            <p className="text-sm text-gray-600 text-center italic">
+            <p className="text-xs uppercase tracking-[0.2em] text-foreground/60 text-center">
               Breglio, 2016, as cited in Dent, 2024
             </p>
           </div>
         </div>
 
         {/* Part 2: How Broadway Makes Money */}
-        <div className="mb-12">
-          <h3 className="text-2xl md:text-3xl font-bold text-broadway-primary mb-6 text-center">
+        <div className="mb-16">
+          <h3 className="font-serif text-2xl md:text-3xl text-primary mb-6 text-center italic">
             How Broadway Makes (or Loses) Money
           </h3>
-          
-          {/* Two-column layout for Where money is made and Costs */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
-            {/* Where money is made column */}
-            <Card className="border-none shadow-md">
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+            <Card className="border border-accent/40 rounded-sm bg-card shadow-none">
               <CardContent className="p-6">
-                <h4 className="text-xl font-semibold text-broadway-primary mb-4">Where money is made</h4>
-                <ul className="list-disc list-inside text-gray-700 space-y-2">
+                <h4 className="font-serif text-xl text-primary mb-4">Where money is made</h4>
+                <ul className="list-disc list-inside text-foreground/85 space-y-2">
                   <li>Ticket sales</li>
                   <li>Merchandise</li>
                   <li>Eventually licensing rights to perform the show purchased by schools, community theaters, and professional theaters (almost always after a show closes on broadway)</li>
@@ -95,11 +88,10 @@ const Economics: React.FC = () => {
               </CardContent>
             </Card>
 
-            {/* Costs column */}
-            <Card className="border-none shadow-md">
+            <Card className="border border-accent/40 rounded-sm bg-card shadow-none">
               <CardContent className="p-6">
-                <h4 className="text-xl font-semibold text-broadway-primary mb-4">Costs</h4>
-                <ul className="list-disc list-inside text-gray-700 space-y-2">
+                <h4 className="font-serif text-xl text-primary mb-4">Costs</h4>
+                <ul className="list-disc list-inside text-foreground/85 space-y-2">
                   <li>Operating budget (as previously mentioned)</li>
                   <li>Advertising</li>
                 </ul>
@@ -107,9 +99,9 @@ const Economics: React.FC = () => {
             </Card>
           </div>
 
-          <Card className="border-none shadow-md bg-broadway-accent/10">
+          <Card className="border-l-4 border-accent border-y-0 border-r-0 rounded-none bg-accent/10 shadow-none">
             <CardContent className="p-6">
-              <p className="text-gray-700 text-center">
+              <p className="text-foreground text-center italic text-lg font-light">
                 A show is profitable when its weekly gross exceeds its operating budget, and unprofitable when it falls below.
               </p>
             </CardContent>
@@ -118,10 +110,9 @@ const Economics: React.FC = () => {
 
         {/* Part 3: What Affects Grosses */}
         <div>
-          <h3 className="text-2xl md:text-3xl font-bold text-broadway-primary mb-8 text-center">
+          <h3 className="font-serif text-2xl md:text-3xl text-primary mb-8 text-center italic">
             What Might Affect a Show's Grosses?
           </h3>
-          
           <EconomicsCarousel />
         </div>
       </div>
@@ -130,4 +121,3 @@ const Economics: React.FC = () => {
 };
 
 export default Economics;
-
