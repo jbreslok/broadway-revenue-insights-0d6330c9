@@ -1,41 +1,39 @@
-
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
   :root {
-    --background: 0 0% 95.7%;
-    --foreground: 222.2 47.4% 11.2%;
+    /* Editorial palette — Theatre Red on cream paper */
+    --background: 39 35% 94%;          /* #f5f1ea */
+    --foreground: 357 80% 13%;         /* #3d0608 */
 
-    --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card: 40 43% 97%;                /* #fbf9f4 */
+    --card-foreground: 357 80% 13%;
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover: 40 43% 97%;
+    --popover-foreground: 357 80% 13%;
 
-    --primary: 359 97% 25%;
-    --primary-foreground: 210 40% 98%;
+    --primary: 357 81% 26%;            /* #7a0d12 curtain red */
+    --primary-foreground: 39 35% 94%;
 
-    --secondary: 47 69% 59%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 44 53% 54%;           /* brass gold */
+    --secondary-foreground: 357 80% 13%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    --muted: 39 25% 88%;
+    --muted-foreground: 357 30% 25%;
 
-    --accent: 47 69% 59%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    --accent: 44 53% 54%;              /* #c9a84c brass */
+    --accent-foreground: 357 80% 13%;
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive: 0 70% 40%;
+    --destructive-foreground: 39 35% 94%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    --border: 44 40% 60%;              /* gold hairline */
+    --input: 44 30% 70%;
+    --ring: 357 81% 26%;
 
-    --radius: 0.5rem;
+    --radius: 0.125rem;
   }
 }
 
@@ -45,32 +43,66 @@
   }
 
   body {
-    @apply bg-broadway-background text-broadway-text font-inter;
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: "kern", "liga", "calt";
   }
 
   h1, h2, h3, h4, h5, h6 {
-    @apply font-playfair;
+    @apply font-serif;
+    letter-spacing: -0.01em;
   }
 }
 
 @layer components {
   .hover-card {
-    @apply bg-white shadow-lg rounded-lg p-4 absolute transform transition-all duration-200 opacity-0 group-hover:opacity-100 z-10;
+    @apply bg-card shadow-lg rounded-sm p-4 absolute transform transition-all duration-200 opacity-0 group-hover:opacity-100 z-10;
   }
-  
+
   .stat-card {
-    @apply bg-white shadow-md rounded-lg p-5 border-l-4 transition-all duration-300 hover:shadow-lg hover:scale-[1.02];
+    @apply bg-card rounded-sm p-5 border border-border/40 transition-all duration-300 hover:border-primary/40;
   }
 
   .chart-container {
     @apply relative mt-10 mb-20;
   }
 
+  /* Editorial chapter heading flanked by gold hairlines */
   .section-heading {
-    @apply text-3xl sm:text-4xl md:text-5xl font-bold text-broadway-primary mb-4;
+    @apply font-serif text-4xl sm:text-5xl md:text-6xl text-primary mb-4 leading-[0.95];
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    text-align: center;
+    justify-content: center;
+  }
+  .section-heading::before,
+  .section-heading::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: hsl(var(--accent) / 0.5);
   }
 
   .section-subheading {
-    @apply text-xl sm:text-2xl font-medium text-broadway-text mb-10;
+    @apply font-sans font-light italic text-lg sm:text-xl text-foreground/70 mb-10 text-center;
   }
+
+  .editorial-kicker {
+    @apply uppercase tracking-[0.3em] text-primary text-[10px] font-bold;
+  }
+
+  .hairline-rule {
+    @apply h-px w-full bg-accent/40;
+  }
+}
+
+@layer utilities {
+  .animate-hero-rise {
+    animation: hero-rise 1.1s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+}
+
+@keyframes hero-rise {
+  0% { opacity: 0; transform: translateY(24px); }
+  100% { opacity: 1; transform: translateY(0); }
 }

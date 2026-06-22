@@ -1,7 +1,14 @@
-
 import React, { useState } from 'react';
-import { Separator } from '@/components/ui/separator';
 import { X, Menu } from 'lucide-react';
+
+const NAV = [
+  { id: 'introduction', label: 'Introduction' },
+  { id: 'visualizations', label: 'Show Data' },
+  { id: 'economics', label: 'Economics' },
+  { id: 'case-study', label: 'Case Study' },
+  { id: 'simulator', label: 'Simulator' },
+  { id: 'works-cited', label: 'Works Cited' },
+];
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -15,49 +22,27 @@ const Header = () => {
   };
 
   return (
-    <header className="bg-broadway-primary text-white shadow-lg sticky top-0 z-50">
-      <nav className="container mx-auto px-4 py-4">
-        <div className="flex items-center justify-between">
-          <h1 className="text-xl md:text-2xl font-bold">Economics of Broadway</h1>
-          
+    <header className="sticky top-0 z-50 border-b border-accent/30 bg-[hsl(357_80%_10%)] text-background">
+      <nav className="container mx-auto px-6 py-4">
+        <div className="flex items-center justify-between gap-8">
+          <button
+            onClick={() => scrollToSection('introduction')}
+            className="font-serif text-2xl tracking-tight"
+          >
+            Broadway <span className="text-accent">Economics</span>
+          </button>
+
           {/* Desktop Navigation */}
-          <div className="hidden md:flex space-x-6">
-            <button 
-              onClick={() => scrollToSection('introduction')}
-              className="hover:text-broadway-accent transition-colors duration-200"
-            >
-              Introduction
-            </button>
-            <button 
-              onClick={() => scrollToSection('visualizations')}
-              className="hover:text-broadway-accent transition-colors duration-200"
-            >
-              Show Data
-            </button>
-            <button 
-              onClick={() => scrollToSection('economics')}
-              className="hover:text-broadway-accent transition-colors duration-200"
-            >
-              Economics of Broadway
-            </button>
-            <button 
-              onClick={() => scrollToSection('case-study')}
-              className="hover:text-broadway-accent transition-colors duration-200"
-            >
-              Case Study
-            </button>
-            <button 
-              onClick={() => scrollToSection('simulator')}
-              className="hover:text-broadway-accent transition-colors duration-200"
-            >
-              Simulator
-            </button>
-            <button 
-              onClick={() => scrollToSection('works-cited')}
-              className="hover:text-broadway-accent transition-colors duration-200"
-            >
-              Works Cited
-            </button>
+          <div className="hidden md:flex items-center gap-7 text-[11px] font-medium uppercase tracking-[0.22em] opacity-90">
+            {NAV.map((item) => (
+              <button
+                key={item.id}
+                onClick={() => scrollToSection(item.id)}
+                className="border-b border-transparent pb-1 transition-colors duration-200 hover:text-accent hover:border-accent"
+              >
+                {item.label}
+              </button>
+            ))}
           </div>
 
           {/* Mobile Menu Button */}
@@ -66,53 +51,22 @@ const Header = () => {
             onClick={() => setIsMenuOpen(!isMenuOpen)}
             aria-label="Toggle menu"
           >
-            {isMenuOpen ? (
-              <X className="h-6 w-6" />
-            ) : (
-              <Menu className="h-6 w-6" />
-            )}
+            {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
           </button>
         </div>
 
         {/* Mobile Navigation */}
         {isMenuOpen && (
-          <div className="md:hidden mt-4 space-y-2">
-            <button 
-              onClick={() => scrollToSection('introduction')}
-              className="block w-full text-left py-2 hover:text-broadway-accent transition-colors duration-200"
-            >
-              Introduction
-            </button>
-            <button 
-              onClick={() => scrollToSection('visualizations')}
-              className="block w-full text-left py-2 hover:text-broadway-accent transition-colors duration-200"
-            >
-              Show Data
-            </button>
-            <button 
-              onClick={() => scrollToSection('economics')}
-              className="block w-full text-left py-2 hover:text-broadway-accent transition-colors duration-200"
-            >
-              Economics of Broadway
-            </button>
-            <button 
-              onClick={() => scrollToSection('case-study')}
-              className="block w-full text-left py-2 hover:text-broadway-accent transition-colors duration-200"
-            >
-              Case Study
-            </button>
-            <button 
-              onClick={() => scrollToSection('simulator')}
-              className="block w-full text-left py-2 hover:text-broadway-accent transition-colors duration-200"
-            >
-              Simulator
-            </button>
-            <button 
-              onClick={() => scrollToSection('works-cited')}
-              className="block w-full text-left py-2 hover:text-broadway-accent transition-colors duration-200"
-            >
-              Works Cited
-            </button>
+          <div className="md:hidden mt-4 border-t border-accent/30 pt-3 space-y-1">
+            {NAV.map((item) => (
+              <button
+                key={item.id}
+                onClick={() => scrollToSection(item.id)}
+                className="block w-full text-left py-2 text-xs uppercase tracking-[0.22em] hover:text-accent transition-colors"
+              >
+                {item.label}
+              </button>
+            ))}
           </div>
         )}
       </nav>
