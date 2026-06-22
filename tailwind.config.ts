@@ -1,4 +1,3 @@
-
 import type { Config } from "tailwindcss";
 
 export default {
@@ -53,14 +52,14 @@ export default {
 					DEFAULT: 'hsl(var(--card))',
 					foreground: 'hsl(var(--card-foreground))'
 				},
-				// Custom colors based on the requested color scheme
+				// Broadway editorial tokens — mapped to semantic theme tokens
 				broadway: {
-					primary: "#7C0A02",    // Rich Burgundy
-					accent: "#E8C547",     // Gold/Champagne
-					background: "#F4F4F4", // Light Gray
-					text: "#2C2C2C",       // Charcoal
-					highlight: "#E63946",  // Bright Red
-					hover: "#3A86FF",      // Electric Blue
+					primary: "hsl(var(--primary))",
+					accent: "hsl(var(--accent))",
+					background: "hsl(var(--background))",
+					text: "hsl(var(--foreground))",
+					highlight: "hsl(var(--primary))",
+					hover: "hsl(var(--accent))",
 				}
 			},
 			borderRadius: {
@@ -70,20 +69,12 @@ export default {
 			},
 			keyframes: {
 				'accordion-down': {
-					from: {
-						height: '0'
-					},
-					to: {
-						height: 'var(--radix-accordion-content-height)'
-					}
+					from: { height: '0' },
+					to: { height: 'var(--radix-accordion-content-height)' }
 				},
 				'accordion-up': {
-					from: {
-						height: 'var(--radix-accordion-content-height)'
-					},
-					to: {
-						height: '0'
-					}
+					from: { height: 'var(--radix-accordion-content-height)' },
+					to: { height: '0' }
 				},
 				'fade-in': {
 					'0%': { opacity: '0' },
@@ -96,8 +87,10 @@ export default {
 				'fade-in': 'fade-in 0.5s ease-out'
 			},
 			fontFamily: {
-				'playfair': ['"Playfair Display"', 'serif'],
-				'inter': ['Inter', 'sans-serif'],
+				serif: ['"DM Serif Display"', 'Georgia', 'serif'],
+				sans: ['"Fira Sans"', 'system-ui', 'sans-serif'],
+				playfair: ['"DM Serif Display"', 'serif'],
+				inter: ['"Fira Sans"', 'sans-serif'],
 			}
 		}
 	},

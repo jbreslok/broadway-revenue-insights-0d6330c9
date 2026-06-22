@@ -1,6 +1,4 @@
-
 import React from 'react';
-import { Card, CardContent } from '@/components/ui/card';
 
 const WorksCited: React.FC = () => {
   const citations = [
@@ -12,31 +10,36 @@ const WorksCited: React.FC = () => {
     'Dent, Mark. "The Economics of Broadway Shows." Thehustle.co, 29 June 2023, thehustle.co/the-economics-of-broadway-shows.',
     'Glassman, Jake. Understanding the Economics of Theater. Interview by Jake Breslow, 11 Mar. 2025.',
     'Lynch, David. Understanding the Economics of Theater. Interview by Jake Breslow, 17 Mar. 2025.',
-    'Riedel, Michael. "How the Lion King Became a $9 Billion Broadway Smash." Vanity Fair, 16 Oct. 2020, www.vanityfair.com/hollywood/2020/10/how-the-lion-king-became-a-dollar9-billion-broadway-smash?srsltid=AfmBOooOKEUxZW74lAoNWTmDRXUF1FXXUYKaQ_elQR2xBCqPMCQ6FXFO. Accessed 29 May 2025.',
+    'Riedel, Michael. "How the Lion King Became a $9 Billion Broadway Smash." Vanity Fair, 16 Oct. 2020, www.vanityfair.com/hollywood/2020/10/how-the-lion-king-became-a-dollar9-billion-broadway-smash.',
     'Schick, Stefan. "The Basics of Investing on Broadway | Loeb & Loeb LLP." Www.loeb.com, Dec. 2023, www.loeb.com/en/insights/publications/2023/12/the-basics-of-investing-on-broadway.',
-    '"Spider-Man Turn off the Dark Tony Awards Wins and Nominations." Broadwayworld.com, 2025, www.broadwayworld.com/tonyawardsshowinfo.php?showname=Spider-Man+Turn+Off+The+Dark. Accessed 29 May 2025.',
-    '"Spiderman on Broadway Store." Spidermanonbroadwaystore.com, 2015, www.spidermanonbroadwaystore.com/. Accessed 29 May 2025.',
+    '"Spider-Man Turn off the Dark Tony Awards Wins and Nominations." Broadwayworld.com, 2025, www.broadwayworld.com/tonyawardsshowinfo.php?showname=Spider-Man+Turn+Off+The+Dark.',
+    '"Spiderman on Broadway Store." Spidermanonbroadwaystore.com, 2015, www.spidermanonbroadwaystore.com/.',
     'The Broadway League. "Grosses - Broadway in NYC | the Broadway League." Www.broadwayleague.com, www.broadwayleague.com/research/grosses-broadway-nyc/.',
     '"The Lion King Tony Awards Info." Www.broadwayworld.com, www.broadwayworld.com/tonyawardsshowinfo.php?showname=The%20Lion%20King.',
-    '"The Spider-Man Chronicles: A Guide to a Year\'s Worth of Legal Action at Spider-Man Turn off the Dark." Playbill, 2025, playbill.com/article/the-spider-man-chronicles-a-guide-to-a-years-worth-of-legal-action-at-spider-man-turn-off-the-dark-com-194645.'
+    '"The Spider-Man Chronicles: A Guide to a Year\'s Worth of Legal Action at Spider-Man Turn off the Dark." Playbill, 2025, playbill.com/article/the-spider-man-chronicles-a-guide-to-a-years-worth-of-legal-action-at-spider-man-turn-off-the-dark-com-194645.',
   ];
 
   return (
-    <section id="works-cited" className="py-16 px-4 md:px-8 bg-gray-50">
-      <div className="container mx-auto">
-        <h2 className="section-heading text-center mb-12">Works Cited</h2>
-        
-        <Card className="border-none shadow-md max-w-4xl mx-auto">
-          <CardContent className="p-6 md:p-8">
-            <div className="space-y-4">
-              {citations.map((citation, index) => (
-                <p key={index} className="text-sm text-gray-700 leading-relaxed pl-8 -indent-8">
-                  {citation}
-                </p>
-              ))}
-            </div>
-          </CardContent>
-        </Card>
+    <section id="works-cited" className="py-20 md:py-28 px-6 bg-muted/40">
+      <div className="container mx-auto max-w-4xl">
+        <p className="editorial-kicker text-center mb-4">Bibliography</p>
+        <h2 className="section-heading">Works Cited</h2>
+
+        <ol className="mt-12 border-t border-accent/40">
+          {citations.map((citation, index) => (
+            <li
+              key={index}
+              className="grid grid-cols-[2.5rem_1fr] gap-4 py-5 border-b border-accent/30"
+            >
+              <span className="font-serif text-primary text-lg leading-tight">
+                {String(index + 1).padStart(2, '0')}
+              </span>
+              <p className="text-sm text-foreground/85 leading-relaxed">
+                {citation}
+              </p>
+            </li>
+          ))}
+        </ol>
       </div>
     </section>
   );
