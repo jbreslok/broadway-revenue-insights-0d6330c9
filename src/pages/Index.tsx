@@ -8,6 +8,7 @@ import CaseStudy from '@/components/CaseStudy';
 import Simulator from '@/components/Simulator';
 import WorksCited from '@/components/WorksCited';
 import Footer from '@/components/Footer';
+import IndustryPerspective from '@/components/IndustryPerspective';
 
 const Index = () => {
   return (
@@ -17,7 +18,9 @@ const Index = () => {
         <Introduction />
         <Visualizations />
         <Economics />
+        <IndustryPerspective />
         <CaseStudy />
+
         <Simulator />
         <WorksCited />
       </main>

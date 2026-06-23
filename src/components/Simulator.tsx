@@ -89,7 +89,7 @@ const Simulator: React.FC = () => {
   return (
     <section id="simulator" className="py-20 md:py-28 px-6 bg-background">
       <div className="container mx-auto max-w-5xl">
-        <p className="editorial-kicker text-center mb-4">Chapter IV</p>
+        <p className="editorial-kicker text-center mb-4">Chapter V</p>
         <h2 className="section-heading">Simulator</h2>
         <p className="section-subheading">A model-driven forecast of weekly gross revenue</p>
 
