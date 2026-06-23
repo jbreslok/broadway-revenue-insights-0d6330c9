@@ -47,7 +47,7 @@ const CaseStudy: React.FC = () => {
   return (
     <section id="case-study" className="py-20 md:py-28 px-6 bg-muted/40">
       <div className="container mx-auto max-w-5xl">
-        <p className="editorial-kicker text-center mb-4">Chapter III</p>
+        <p className="editorial-kicker text-center mb-4">Chapter IV</p>
         <h2 className="section-heading">Case Study</h2>
         <p className="section-subheading">
           The Lion King vs. Spider-Man: Turn Off the Dark

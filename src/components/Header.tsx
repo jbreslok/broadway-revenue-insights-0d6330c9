@@ -5,10 +5,12 @@ const NAV = [
   { id: 'introduction', label: 'Introduction' },
   { id: 'visualizations', label: 'Show Data' },
   { id: 'economics', label: 'Economics' },
+  { id: 'industry-perspective', label: 'Interview' },
   { id: 'case-study', label: 'Case Study' },
   { id: 'simulator', label: 'Simulator' },
   { id: 'works-cited', label: 'Works Cited' },
 ];
+
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);

@@ -9,7 +9,9 @@ const WorksCited: React.FC = () => {
     '---. "Broadway Investing 101 Masterclass Replay." Kendavenport.co, 2025, kendavenport.co/broadwayinvestingwebinar-march2025-replay. Accessed 29 May 2025.',
     'Dent, Mark. "The Economics of Broadway Shows." Thehustle.co, 29 June 2023, thehustle.co/the-economics-of-broadway-shows.',
     'Glassman, Jake. Understanding the Economics of Theater. Interview by Jake Breslow, 11 Mar. 2025.',
+    'Holt, BJ. The General Manager\'s Role on Broadway. Interview by Jake Breslow, 2026.',
     'Lynch, David. Understanding the Economics of Theater. Interview by Jake Breslow, 17 Mar. 2025.',
+
     'Riedel, Michael. "How the Lion King Became a $9 Billion Broadway Smash." Vanity Fair, 16 Oct. 2020, www.vanityfair.com/hollywood/2020/10/how-the-lion-king-became-a-dollar9-billion-broadway-smash.',
     'Schick, Stefan. "The Basics of Investing on Broadway | Loeb & Loeb LLP." Www.loeb.com, Dec. 2023, www.loeb.com/en/insights/publications/2023/12/the-basics-of-investing-on-broadway.',
     '"Spider-Man Turn off the Dark Tony Awards Wins and Nominations." Broadwayworld.com, 2025, www.broadwayworld.com/tonyawardsshowinfo.php?showname=Spider-Man+Turn+Off+The+Dark.',

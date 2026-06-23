@@ -1,6 +1,6 @@
 import React from 'react';
 import { Card, CardContent } from '@/components/ui/card';
-import EconomicsCarousel from './EconomicsCarousel';
+
 
 const Economics: React.FC = () => {
   return (
@@ -113,8 +113,47 @@ const Economics: React.FC = () => {
           <h3 className="font-serif text-2xl md:text-3xl text-primary mb-8 text-center italic">
             What Might Affect a Show's Grosses?
           </h3>
-          <EconomicsCarousel />
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <Card className="border border-accent/40 rounded-sm bg-card shadow-none">
+              <CardContent className="p-6">
+                <h4 className="font-serif text-xl text-primary mb-4">In the Show's Direct Control</h4>
+                <ul className="space-y-3 text-foreground/85 text-[15px] leading-relaxed">
+                  <li><span className="font-semibold text-foreground">Stunt casting.</span> Bringing in a celebrity or returning Broadway star for a limited run reliably spikes ticket demand and average prices.</li>
+                  <li><span className="font-semibold text-foreground">Ticket pricing strategy.</span> Premium seats, dynamic pricing, discount codes, TKTS, rush, and digital lottery all shape both gross and the audience mix.</li>
+                  <li><span className="font-semibold text-foreground">Marketing campaign.</span> Social-media presence, TikTok clips of show numbers, Times Square out-of-home advertising, and email/CRM to past buyers.</li>
+                  <li><span className="font-semibold text-foreground">Production quality and consistency.</span> Maintaining performance standards, swing/understudy depth, and reliable show conditions keeps word-of-mouth from turning negative.</li>
+                </ul>
+              </CardContent>
+            </Card>
+
+            <Card className="border border-accent/40 rounded-sm bg-card shadow-none">
+              <CardContent className="p-6">
+                <h4 className="font-serif text-xl text-primary mb-4">Out of the Show's Control</h4>
+                <ul className="space-y-3 text-foreground/85 text-[15px] leading-relaxed">
+                  <li><span className="font-semibold text-foreground">Reviews and awards.</span> A <em>New York Times</em> rave or a Best Musical Tony win can extend a run for years; a pan can sink a show in weeks.</li>
+                  <li><span className="font-semibold text-foreground">Word of mouth.</span> Audience reactions on TikTok, Instagram, and Reddit increasingly outweigh traditional critics for younger buyers.</li>
+                  <li><span className="font-semibold text-foreground">Agent and talent dynamics.</span> When a star's representation pushes hard or a lead departs, casting churn can ripple into marketing and grosses.</li>
+                </ul>
+              </CardContent>
+            </Card>
+
+            <Card className="border border-accent/40 rounded-sm bg-card shadow-none">
+              <CardContent className="p-6">
+                <h4 className="font-serif text-xl text-primary mb-4">External Factors</h4>
+                <ul className="space-y-3 text-foreground/85 text-[15px] leading-relaxed">
+                  <li><span className="font-semibold text-foreground">Time of year.</span> Holiday weeks and summer drive tourist-heavy grosses; January and post-Labor Day are historically the softest stretches.</li>
+                  <li><span className="font-semibold text-foreground">Macro events.</span> Pandemics, recessions, transit strikes, and weather all suppress walk-up and tourist sales.</li>
+                  <li><span className="font-semibold text-foreground">Competing shows.</span> A crowded slate of new openings or a juggernaut next door (e.g. <em>Wicked</em>, <em>Hamilton</em>) splits the available audience.</li>
+                  <li><span className="font-semibold text-foreground">Theater size.</span> A 1,900-seat house has a much higher ceiling — and a much higher weekly break-even — than a 600-seat one.</li>
+                  <li><span className="font-semibold text-foreground">Target demographic.</span> Family, tourist, and adult-skewing shows each draw from differently-sized pools.</li>
+                  <li><span className="font-semibold text-foreground">Tourism and exchange rates.</span> International visitors are a major share of Broadway's audience; a strong dollar or visa slowdowns reduce that pool.</li>
+                </ul>
+              </CardContent>
+            </Card>
+          </div>
         </div>
+
       </div>
     </section>
   );
